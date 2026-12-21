@@ -53,7 +53,7 @@ enum4linux -a <IP_ALVO>
 ```
 
 ```bash
-medusa -h <IP_ALVO> -U users.txt -p password -M smbnt
+medusa -h <IP_ALVO> -U users.txt -p wordlist.txt -M smbnt -t 2 -T 50
 
 ```
 
